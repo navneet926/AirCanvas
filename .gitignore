@@ -20,6 +20,7 @@ dist/
 # Exports & local media
 exports/
 *.png
+!assets/*.png
 *.jpg
 *.mp4
 

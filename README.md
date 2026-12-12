@@ -1,11 +1,19 @@
 # AirCanvas Studio
 
+[![CI](https://github.com/navneet926/AirCanvas/actions/workflows/ci.yml/badge.svg)](https://github.com/navneet926/AirCanvas/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/badge/Release-v1.0.0-blue)](https://github.com/navneet926/AirCanvas/releases)
 [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.11-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.21-0097A7)](https://developers.google.com/mediapipe)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **AirCanvas Studio** is a real-time, touchless computer-vision drawing studio powered by **OpenCV** and **MediaPipe Hands**. Point your index finger in front of a standard webcam to sketch freehand strokes, draw geometric shapes, switch colors via hover-dwell gestures, erase with an open palm, undo/redo mistakes, and export artwork to PNG.
+
+<div align="center">
+
+![AirCanvas Studio Preview](assets/preview.png)
+
+</div>
 
 ---
 
