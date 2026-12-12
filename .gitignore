@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+venv311/
+.venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Exports & local media
+exports/
+*.png
+*.jpg
+*.mp4
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
